@@ -1,8 +1,8 @@
 ## Hi there! 👋
 
-I'm an ESOL lecturer with a background in Anthropology, Psychology, and Film, Television and Media Studies. My professional experience includes education, community research, quality assurance, project coordination and digital operations.
+My background is in Social Sciences and Film, Television and Media Studies. My professional experience includes education, community research, quality assurance, project coordination and digital operations.
 
-I'm currently developing my data analytics skills through Mission Ready, building on my existing experience in research, data collection and interpretation.
+I'm currently developing my data analytics skills through further training, building on my existing experience in research, data collection and interpretation.
 
 ### 🌱 Currently learning
 - Excel – data cleaning, analysis and visualisation
