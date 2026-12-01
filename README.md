@@ -1,4 +1,4 @@
-<h1 align="center">Kia ora, I'm Monalisa Owen 🌿</h1>
+<h1 align="center">Kia ora, I'm Monalisa Owen 😊</h1>
 
 <p align="center">
   <em>Connecting people, research and data</em>
