@@ -1,73 +1,96 @@
-# Kia ora, I'm Monalisa Owen 🌿
+<h1 align="center">Kia ora, I'm Monalisa Owen 🌿</h1>
 
-### Connecting people, research and data
+<p align="center">
+  <em>Connecting people, research and data</em>
+</p>
+
+<p align="center">
+  Education · Research · Data Analytics
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/monalisa-owen-0002b9379/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-354E41?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
 
 ## About me
 
-I'm an ESOL lecturer transitioning into data analytics, with an academic background in Anthropology, Psychology, and Film, Television and Media Studies.
+I'm an ESOL lecturer transitioning into data analytics, with a background in social sciences, media studies and community research.
 
-My professional experience spans education, community research, quality assurance, project coordination and digital operations. Through Mission Ready, I am building on my research and analytical skills by developing practical experience with data analytics and technology.
+My professional experience spans education, research, quality assurance, project coordination and digital operations. Through Mission Ready, I'm building on these experiences by developing practical skills in data analytics and technology.
 
-I'm interested in understanding the stories behind data, particularly in education and social research, and using these insights to support informed decisions.
+I'm particularly interested in the stories behind data and how these insights can help us better understand people, improve educational outcomes and support informed decisions.
 
-## 🛠️ Technical skills
+---
 
-**Data analysis and visualisation**
+## Technical toolkit
 
-![Excel](https://img.shields.io/badge/Excel-354E41?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-354E41?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-354E41?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-354E41?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-354E41?style=for-the-badge)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-354E41?style=for-the-badge)
+### Data analysis and visualisation
 
+![Excel](https://img.shields.io/badge/Microsoft_Excel-354E41?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-354E41?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-354E41?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-354E41?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-354E41?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-354E41?style=flat-square)
 
-**Additional tools and platforms**
+### Platforms and development tools
 
-![Azure](https://img.shields.io/badge/Azure-87977B?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-87977B?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-87977B?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-87977B?style=for-the-badge)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-87977B?style=flat-square)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-87977B?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-87977B?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-87977B?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-87977B?style=flat-square&logo=github&logoColor=white)
 
-## 📂 Project portfolio
+---
+
+## Project portfolio
 
 | Project | Skills applied |
 |---|---|
-| Data Structures and Creating Functions in Python | Python programming, functions and data structures |
+| Data Structures and Creating Functions in Python | Python fundamentals, functions and data structures |
 | Exploring and Analyzing Data with Pandas | Data cleaning, manipulation and analysis |
 | Exploratory Data Analysis | Data visualisation, pattern recognition and interpretation |
 | Predicting House Prices with Multiple Linear Regression | Statistical analysis and predictive modelling |
 
-## 🤝 Professional strengths
+---
 
-- Research and data interpretation
-- Survey design and data collection
+## Professional strengths
+
+- Research, data collection and interpretation
+- Survey design
 - Critical thinking and problem-solving
-- Communication and storytelling
+- Communication and data storytelling
 - Project coordination and quality assurance
 - Collaboration and relationship building
 
-## 🔍 Areas of interest
+---
 
-- Data analytics and visualisation
+## Interests and career direction
+
+I'm interested in opportunities in data analytics, research analytics and education data analytics, particularly where research and technology can contribute to meaningful outcomes.
+
+My areas of interest include:
+
 - Education research and analytics
 - Social and community research
-- Data storytelling
+- Data storytelling and visualisation
 - Technology and innovation
-
-## 🌱 Career aspirations
-
-I am interested in opportunities as a Data Analyst, Research Analyst or Education Data Analyst, where I can combine my professional experience and research background with my developing technical skills.
-
-## 🌿 My values
-
-Education • Community • Collaboration • Family • Purpose
-
-These values guide my approach to learning, working with others and contributing to meaningful projects.
 
 ---
 
-*Learning with purpose and making meaningful connections through data.*
+<h3 align="center">What matters to me</h3>
+
+<p align="center">
+  Education · Community · Collaboration · Family · Purpose
+</p>
+
+<p align="center">
+  <em>Learning with purpose. Making meaningful connections through data.</em>
+</p>
 
 
 
