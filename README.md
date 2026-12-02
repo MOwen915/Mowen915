@@ -42,7 +42,6 @@ I'm particularly interested in the stories behind data and how these insights ca
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-87977B?style=flat-square)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-87977B?style=flat-square)
 ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-87977B?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-87977B?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-87977B?style=flat-square&logo=github&logoColor=white)
 
 ---
